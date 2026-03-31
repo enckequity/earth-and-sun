@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors — Deep navy primary, copper secondary, amber accent */
+  --color-brand-950: #0a1628;
+  --color-brand-900: #0f2240;
+  --color-brand-800: #162e54;
+  --color-brand-700: #1e3f6e;
+  --color-brand-600: #2a5490;
+  --color-brand-500: #3670b5;
+  --color-brand-400: #5a92cc;
+  --color-brand-300: #8cb5de;
+  --color-brand-200: #bed7ef;
+  --color-brand-100: #e0ecf7;
+  --color-brand-50: #f0f5fb;
+
+  /* Copper / Warm metallic */
+  --color-copper-900: #4a2818;
+  --color-copper-800: #6b3a22;
+  --color-copper-700: #8c4c2c;
+  --color-copper-600: #a85e35;
+  --color-copper-500: #c47a4a;
+  --color-copper-400: #d49768;
+  --color-copper-300: #e2b48e;
+  --color-copper-200: #efd2b8;
+  --color-copper-100: #f7e8db;
+  --color-copper-50: #fbf4ee;
+
+  /* Amber accent for CTAs */
+  --color-amber-600: #d97706;
+  --color-amber-500: #f59e0b;
+  --color-amber-400: #fbbf24;
+
+  /* Neutral — cool slate */
+  --color-slate-950: #0c0f17;
+  --color-slate-900: #111827;
+  --color-slate-800: #1e293b;
+  --color-slate-700: #334155;
+  --color-slate-600: #475569;
+  --color-slate-500: #64748b;
+  --color-slate-400: #94a3b8;
+  --color-slate-300: #cbd5e1;
+  --color-slate-200: #e2e8f0;
+  --color-slate-100: #f1f5f9;
+  --color-slate-50: #f8fafc;
+
+  /* Font families */
+  --font-heading: "Outfit", system-ui, sans-serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+}
+
+/* Smooth scrolling with offset for sticky header */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-slate-900);
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Focus visible styles */
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+/* Selection color */
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-brand-900);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
